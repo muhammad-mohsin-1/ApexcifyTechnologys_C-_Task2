@@ -1,6 +1,6 @@
-================================================================================
+
                SCHOOL OR ACADEMY MANAGEMENT SYSTEM (AUTH MODULE)
-================================================================================
+               
 
 Version:   1.0 (Logic Edition)
 Language:  C++
@@ -63,6 +63,5 @@ and providing immediate feedback (Red Color + Beep Sound) on errors.
 * Windows OS (Required for Color/Sound functions).
 * Any C++ Compiler (Dev-C++, Visual Studio, GCC).
 
-================================================================================
-Developed by [Your Name / Apexify Technologies]
-================================================================================
+
+Developed by [Muhammad Mohsin / Apexify Technologies]
